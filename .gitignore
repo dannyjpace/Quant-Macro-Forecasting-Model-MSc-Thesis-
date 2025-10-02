@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+
+# Large data files (optional - remove lines if you want to include them)
+data/raw/
+*.npy
+
+# Environment
+.env
